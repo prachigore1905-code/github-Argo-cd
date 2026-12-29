@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: prachigore19/sample
+          image: aarushtechnologies/app
           ports:
             - containerPort: 80
