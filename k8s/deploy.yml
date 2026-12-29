@@ -2,20 +2,21 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: nginx-web
-  namespace: default
+  name: nginx-deployment
+  labels:
+    app: nginx
 spec:
-  replicas: 2
+  replicas: 5
   selector:
     matchLabels:
-      app: nginx-web
+      app: nginx
   template:
     metadata:
       labels:
-        app: nginx-web
+        app: nginx
     spec:
       containers:
         - name: nginx
-          image: nginx:latest
+          image: nginx
           ports:
             - containerPort: 80
